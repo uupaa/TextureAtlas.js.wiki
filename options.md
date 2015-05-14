@@ -27,11 +27,11 @@ options.useCache に true を指定するとキャッシュが有効になり、
 
 - options.useCache = true (上の画面)
     - TextureAtlas#updateCache() に 103ms を使っています
-    - 1フレームの描画速度は 1.6ms です。これはキャッシュ作成後の値です
+    - fps は 60.1 で、描画コストは 1.6ms です。この数値はキャッシュ作成後の値です
 
 - options.useCache = false (下の画面)
     - TextureAtlas#updateCache() は使っていません
-    - 1フレームの描画速度は 5.4ms です。
+    - fps は 60.1 で、描画コストは 5.4ms です
 
 | options.useCache | TextureAtlas#updateCache() による<br />キャッシュ作成コスト | 1フレームあたりの<br />描画コスト        |
 |------------------|--------------------|------------------|
