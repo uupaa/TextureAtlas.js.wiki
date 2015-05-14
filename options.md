@@ -27,7 +27,7 @@ options.useCache = false の場合は、キャッシュ作成のコストを支�
 
 まとめるとこうなります。
 
-| options.useCache | TextureAtlas#updateCache() による<br />キャッシュ作成コスト | 描画コスト        |
+| options.useCache | TextureAtlas#updateCache() による<br />キャッシュ作成コスト | 1フレームあたりの描画コスト        |
 |------------------|--------------------|------------------|
 | true             | 103ms              | 1.6ms            |
 | false            |   0ms              | 5.4ms            |
