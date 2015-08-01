@@ -1,4 +1,5 @@
-- [Home](./Home)
-    - [API](./TextureAtlas)
-    - options
-        - [useCache](./options#usecache)
+[Home](./Home)
+
+- [API](./TextureAtlas)
+- options
+- [useCache](./options#usecache)
